@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.12-1** · commit `5c2dacc` · 2026-12-12
+Változat: **r2026.12.13-1** · commit `82f91a4` · 2026-12-13
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -287,6 +287,8 @@ A **Cég** (a Salesforce Accountja) a szervezet támogatói közül a vállalat,
 - `CEG-AC-11` Az Új cég lehetőség a választóban gépelés nélkül is látszik
 - `CEG-AC-12` A cég lapja két egyenlő oszlopban mutatja az adatokat és a kapcsolódó listákat
 - `CEG-AC-13` Fájlok a Cég lapján, a rekord láthatóságával
+- `CEG-AC-15` A tévedésből létrejött Cég törölhető
+- `CEG-AC-16` A duplikált Cég látszik a listán és a Cég lapján
 
 ### Partnerportál (Fundraiser One)
 
@@ -333,6 +335,7 @@ A szervezet külső rendszere (pl. egy weboldali kérdőív) **egy biztonságos 
 - `INTEG-AC-12` A felmérés kitöltője azonnal lehetőségként jelenik meg
 - `INTEG-AC-13` Külső rendszer a szervezet adatait is frissítheti, lead nélkül
 - `INTEG-AC-14` A Civil Tájoló naponta frissíti és bővíti a Cég-készletet
+- `INTEG-AC-15` Az eltérő ÁFA-kódú adószám nem hoz létre duplikált Céget
 
 ### Egyedi mezők és elrendezések (Fundraiser One)
 
@@ -687,8 +690,14 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-80` Ha Feri hibázik, a hiba oka azonnal látszik
 - `FERI-AC-81` Feri képességei minden kiadás előtt éles próbán mennek át
 - `FERI-AC-82` Ferinek anyagot lehet adni, a személyes adat továbbra is el van zárva előle
-- `FERI-AC-83` A posztok a szervezet saját képeivel mennek ki
+- `FERI-AC-83` A posztok a szervezet saját képeivel és videóival mennek ki
 - `FERI-AC-84` A szervezet egyszer feltölti, Feri minden beszélgetésben használhatja
+- `FERI-AC-85` Feri a szervezet saját anyagaiból idéz, megnevezve a forrást
+- `FERI-AC-86` Feri a posztokat és hírleveleket a legerősebb modellel írja
+- `FERI-AC-87` Feri a projektben megadott hosszon és hangon ír
+- `FERI-AC-88` Feri válasza egy kattintással másolható
+- `FERI-AC-89` A Jóváhagyás fülön csak a releváns felmérés-elemzések látszanak
+- `FERI-AC-90` Külön Social media projekt vihető a LinkedInre és a Facebook-oldalakra
 
 ### Arculat és sablonok
 
@@ -781,6 +790,7 @@ A szervezet (alapítvány, egyesület) a platform ügyfele: hozzá tartoznak az 
 - `SZERVEZET-AC-49` Ha a levélküldési keret kimerül, a regisztráció érthetően megmondja, mi történt és mit tegyél
 - `SZERVEZET-AC-50` A munkatárs előre látja, mely szervezeti adatokat csak az admin módosíthat
 - `SZERVEZET-AC-51` A szervezet és a képviselő elérhetősége egyértelmű, saját mezőkben él
+- `SZERVEZET-AC-52` A Beállítások minden oldala kihasználja a képernyőt
 
 ### Felhasználók, belépés és szerepkörök
 
@@ -895,6 +905,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.12-1 — 2026-12-12
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.11-2 — 2026-12-11
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.11-1 — 2026-12-11
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -954,15 +976,3 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Ökoszisztéma:** A lead-cím jelzője a regiszterből:
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
 - **Fundraiser One:** Egylépcsős feliratkozás:
-
-### r2026.12.08-1 — 2026-12-08
-
-- **Ökoszisztéma:** A Fundraiser One az alapértelmezett márka:
-- **Fussuk Össze:** A Fussuk Össze-app új neve és alapállapota:
-- **Fundraiser One:** Felmérés-elemzés Feri-skillként: · Biztonsági javítás — a weboldal-olvasás átirányításai (, [biztonsági]): · Data Import: Cég típus: · Az adományoldal örökli az Arculatot: · Meta több Facebook-oldallal: · Törlés pénzügyi nyom nélkül: · Felületi javítások: · [Biztonsági] A felmérés-elemzés leveleiben a szervezet neve és a kitöltő címe szövegként jelenik meg: · Alkalmazás-kezelő:
-
-### r2026.12.07-2 — 2026-12-07
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
