@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.13-1** · commit `82f91a4` · 2026-12-13
+Változat: **r2026.12.14-3** · commit `20c575d` · 2026-12-14
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -697,7 +697,13 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-87` Feri a projektben megadott hosszon és hangon ír
 - `FERI-AC-88` Feri válasza egy kattintással másolható
 - `FERI-AC-89` A Jóváhagyás fülön csak a releváns felmérés-elemzések látszanak
-- `FERI-AC-90` Külön Social media projekt vihető a LinkedInre és a Facebook-oldalakra
+- `FERI-AC-90` Külön Social media projekt vihető minden Facebook-oldalra és LinkedIn-profilra
+- `FERI-AC-91` A poszt arra az oldalra megy, amelyet a projektben kiválasztottál
+- `FERI-AC-92` Amit Feri tanul, azt te hagyod jóvá
+- `FERI-AC-93` A hétfői levélből egy kattintással elfogadod vagy elveted, amit Feri tanult
+- `FERI-AC-94` Feri csak azt jegyzi meg, amit kifejezetten szabálynak mondtál
+- `FERI-AC-95` A Facebook-projektben tanult szabály a LinkedIn-posztba nem kerül át
+- `FERI-AC-96` A videós poszthoz Feri briefet ír a videókészítőnek
 
 ### Arculat és sablonok
 
@@ -905,6 +911,24 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.14-1 — 2026-12-14
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.13-1 — 2026-12-13
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.12-2 — 2026-12-12
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.12-1 — 2026-12-12
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -958,21 +982,3 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
 - **Fundraiser One:** Objektum-kezelő · Elrendezés: semmi nem esik ki · A levél és a journey a Cég adataiból is dolgozik · Data Import · Cég-betöltő: Típus oszlop és a cégnév a listán
-
-### r2026.12.08-4 — 2026-12-08
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** Felmérés-elemzés — az élő próba javításai · Objektum-kezelő · Elrendezés: semmi nem esik ki · A levél és a journey a Cég adataiból is dolgozik · Data Import · Cég-betöltő: Típus oszlop és a cégnév a listán
-
-### r2026.12.08-3 — 2026-12-08
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.08-2 — 2026-12-08
-
-- **Ökoszisztéma:** A lead-cím jelzője a regiszterből:
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** Egylépcsős feliratkozás:
