@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.14-3** · commit `20c575d` · 2026-12-14
+Változat: **r2026.12.15-1** · commit `811c349` · 2026-12-15
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -189,6 +189,7 @@ Csak `fussuk_ossze` csomagú szervezetnél a menüpont helyén ez áll: „A Lea
 - `LEAD-AC-25` A lead-levelek linkjei a szervezet lead-címére mutatnak
 - `LEAD-AC-26` Több választásnál minden választott sorozat üdvözlő journey-je elindul
 - `LEAD-AC-27` Szervezet a hírlevél- és a Műhely-oldalon
+- `LEAD-AC-28` A lead mindig Céghez kerül, a duplikátumról az admin feladatot kap
 
 ### Fizetés, Stripe és jutalék
 
@@ -287,6 +288,7 @@ A **Cég** (a Salesforce Accountja) a szervezet támogatói közül a vállalat,
 - `CEG-AC-11` Az Új cég lehetőség a választóban gépelés nélkül is látszik
 - `CEG-AC-12` A cég lapja két egyenlő oszlopban mutatja az adatokat és a kapcsolódó listákat
 - `CEG-AC-13` Fájlok a Cég lapján, a rekord láthatóságával
+- `CEG-AC-14` A duplikált Cég egy lépésben összevonható, semmi nem vész el
 - `CEG-AC-15` A tévedésből létrejött Cég törölhető
 - `CEG-AC-16` A duplikált Cég látszik a listán és a Cég lapján
 
@@ -704,6 +706,10 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-94` Feri csak azt jegyzi meg, amit kifejezetten szabálynak mondtál
 - `FERI-AC-95` A Facebook-projektben tanult szabály a LinkedIn-posztba nem kerül át
 - `FERI-AC-96` A videós poszthoz Feri briefet ír a videókészítőnek
+- `FERI-AC-97` Feri hosszú válasza nem vész el: egy gombbal folytatja
+- `FERI-AC-98` Feri lépésenként, olvasható részekben dolgozik
+- `FERI-AC-99` Feri csetje nyugodtabb, dokumentumszerű felületet kapott
+- `FERI-AC-100` A beragadt vagy fölösleges poszt egy kattintással törölhető, a Bufferből is
 
 ### Arculat és sablonok
 
@@ -911,6 +917,24 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.14-4 — 2026-12-14
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.14-3 — 2026-12-14
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.14-2 — 2026-12-14
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.14-1 — 2026-12-14
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -964,21 +988,3 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
 - **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.08-7 — 2026-12-08
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** Partner szint és láthatósági modell — adatbázis-alap: · Partner CRM app és partner-meghívás: · Cég-foglalás a partnereknek — háttér és Foglalásaim: · Lead-foglalás a partnereknek · A partner CRM-je — Cég-készlet, saját rekordok, 1:1 levél, riportok: · A meghívott partner nem kap szervezet-regisztrációs kényszert: · Civil Tájoló-szinkron, rendszer által írt mező · Csatolmány a Cégen és a partner 1% jelentése · Szolgáltatásleírás géppel olvasható formában, partner-brain sablon
-
-### r2026.12.08-6 — 2026-12-08
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** Feri journey-piszkozata feltételekkel · Demóigénylés az FFNK-ba, Cég-frissítés az integrációs végponton · Objektum-kezelő · Mezők: többsoros súgó, típusjavítás
-
-### r2026.12.08-5 — 2026-12-08
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** Objektum-kezelő · Elrendezés: semmi nem esik ki · A levél és a journey a Cég adataiból is dolgozik · Data Import · Cég-betöltő: Típus oszlop és a cégnév a listán
