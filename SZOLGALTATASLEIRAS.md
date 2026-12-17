@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.15-1** · commit `811c349` · 2026-12-15
+Változat: **r2026.12.17-1** · commit `7963473` · 2026-12-17
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -609,7 +609,7 @@ A Data Import app a szervezet korábbi nyilvántartását (Excel- vagy CSV-tábl
 
 ### Feri (FeR1)
 
-Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, `feri` termék), bármely FR1-szint mellé, a Start mellé is. Az első változatban egy beszélgetős felület: a szervezet fundraising-asszisztense, amely a szervezet munkájában segít, magáncélú kérésben (pl. házi feladat, recept) nem — ilyenkor udvariasan visszaterel. Szervezetenként marketing-szerepre is állítható. Feri csak piszkozatot ír: nem küld, nem publikál, adatot nem módosít (ezt a rendszer-utasítás mondja a modellnek; a modellnek nincs is eszköze ilyesmire). A szervezet adatait három szűk olvasó eszközön át látja, mindig a bejelentkezett felhasználó jogával (lásd „Amit Feri a szervezetről lát”); feladatot javasolhat, amelyet a felhasználó a Feladatok fülön kezel; a Social media képességével (heti kör) közösségimédia-poszt-piszkozatokat készít, amelyeket a felhasználó a Jóváhagyás fülön szerkeszt, képpel lát el és hagy jóvá. A Fundraiser One működéséről és a fundraising-módszertanról a saját tudásbázisából válaszol (lásd „FR1-tudásbázis és módszertan”), és az **FR1 Bevezetés** projektben a szervezet beállítását lépésenként végigvezeti (lásd ott; három területen (az alap arculat színei, a szervezet leírása, a gyári journey-k levelei és indítása) beállítási javaslatot tesz, amelyet a felhasználó jóváhagyása élesít és vissza lehet állítani). A szervezetről közös **Szervezeti memóriája** is van: amit a beszélgetésekből naponta megtanul, vagy amit kifejezetten feljegyeztetnek vele, azt minden beszélgetésben figyelembe veszi (lásd „Szervezeti memória”).
+Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, `feri` termék), bármely FR1-szint mellé, a Start mellé is. Az első változatban egy beszélgetős felület: a szervezet fundraising-asszisztense, amely a szervezet munkájában segít, magáncélú kérésben (pl. házi feladat, recept) nem — ilyenkor udvariasan visszaterel. Szervezetenként marketing-szerepre is állítható. Feri csak piszkozatot ír: nem küld, nem publikál, adatot nem módosít (ezt a rendszer-utasítás mondja a modellnek; a modellnek nincs is eszköze ilyesmire). A szervezet adatait három szűk olvasó eszközön át látja, mindig a bejelentkezett felhasználó jogával (lásd „Amit Feri a szervezetről lát”); feladatot javasolhat, amelyet a felhasználó a Feladatok fülön kezel; a Social media képességével közösségimédia-poszt-piszkozatokat készít, amelyeket a felhasználó a Jóváhagyás fülön szerkeszt, képpel lát el és hagy jóvá. A Fundraiser One működéséről és a fundraising-módszertanról a saját tudásbázisából válaszol (lásd „FR1-tudásbázis és módszertan”), és az **FR1 Bevezetés** projektben a szervezet beállítását lépésenként végigvezeti (lásd ott; három területen (az alap arculat színei, a szervezet leírása, a gyári journey-k levelei és indítása) beállítási javaslatot tesz, amelyet a felhasználó jóváhagyása élesít és vissza lehet állítani). A szervezetről közös **Szervezeti memóriája** is van: amit a beszélgetésekből naponta megtanul, vagy amit kifejezetten feljegyeztetnek vele, azt minden beszélgetésben figyelembe veszi (lásd „Szervezeti memória”).
 
 **Kik használják**
 
@@ -630,7 +630,6 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-10` A posztot és a projekteket a szervezet adminja írja; a poszthoz a Feri-licenc mellett Fundraiser One is kell
 - `FERI-AC-11` A projekt- és a szervezeti instrukció szövege a modell előtt maszkolódik; személyes adatot ide nem szabad írni (a felület is figyelmeztet)
 - `FERI-AC-13` A jóváhagyás után a poszt kézi lépés nélkül a Bufferbe kerül, a tervezett időpontra; az ütemezett és a hibás állapotot a szerver írja, a felhasználó nem
-- `FERI-AC-14` Hetente egyszer szervezetenként egy esedékesség-feladat jár, és minden Feri-feladatról e-mail megy a szervezet adminjainak
 - `FERI-AC-15` A Bevezetésben a „kész” állapotot a rendszer adata mondja ki, nem a felhasználó állítása és nem a modell
 - `FERI-AC-16` Feri a rendszer működéséről a tudásbázisból válaszol, nem találgat; a tudásbázis ügyfélnek szűrt (belső szakaszok, platform-admin terület, döntés- és teendő-hivatkozások nélkül), és a telepítés a kiadott dokumentációból tölti be
 - `FERI-AC-17` A Feri próbaidőszaka bejelentkezés nélkül, egy kattintással lemondható a próba-levelekben kapott egyszer használható linkről (a lemondáskor a Feri azonnal megszűnik, terhelés nincs; visszajelzés kérhető, nem kötelező)
@@ -691,7 +690,7 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-79` Feri a partnernél csak a jelentést írja, a szervezet adataihoz nem fér
 - `FERI-AC-80` Ha Feri hibázik, a hiba oka azonnal látszik
 - `FERI-AC-81` Feri képességei minden kiadás előtt éles próbán mennek át
-- `FERI-AC-82` Ferinek anyagot lehet adni, a személyes adat továbbra is el van zárva előle
+- `FERI-AC-82` Ferinek anyagot lehet adni; a csatolt képet látja, a rendszer személyes adatai továbbra is el vannak zárva előle
 - `FERI-AC-83` A posztok a szervezet saját képeivel és videóival mennek ki
 - `FERI-AC-84` A szervezet egyszer feltölti, Feri minden beszélgetésben használhatja
 - `FERI-AC-85` Feri a szervezet saját anyagaiból idéz, megnevezve a forrást
@@ -710,6 +709,13 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-98` Feri lépésenként, olvasható részekben dolgozik
 - `FERI-AC-99` Feri csetje nyugodtabb, dokumentumszerű felületet kapott
 - `FERI-AC-100` A beragadt vagy fölösleges poszt egy kattintással törölhető, a Bufferből is
+- `FERI-AC-101` Képernyőképet egy mozdulattal adhatsz Ferinek
+- `FERI-AC-102` Feri ott folytatja, ahol abbahagytad
+- `FERI-AC-103` Az oldalsávban mindig látszik, melyik projektben és beszélgetésben vagy
+- `FERI-AC-104` Feri látja, mi ment ki és mi működött
+- `FERI-AC-105` A Bufferben írt posztok is egy helyen látszanak
+- `FERI-AC-106` Feri hozzád igazodik
+- `FERI-AC-107` Minden poszthoz kapsz márkahű képet, fotó nélkül is
 
 ### Arculat és sablonok
 
@@ -747,6 +753,7 @@ A szervezet **arculata** egy helyen él: logó, hivatalos weboldal, **Arculat-k�
 - `ARCULAT-AC-23` Nyitókép öröklése
 - `ARCULAT-AC-24` Összeg-javaslatok öröklése
 - `ARCULAT-AC-25` Fejléc és favicon
+- `ARCULAT-AC-26` Saját, márkahű képsablonok a posztokhoz
 
 ## Szervezetek, felhasználók, üzemeltetés
 
@@ -917,6 +924,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.15-1 — 2026-12-15
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.14-5 — 2026-12-14
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.14-4 — 2026-12-14
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -972,18 +991,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** nincs ügyfelet érintő változás.
 
 ### r2026.12.09-3 — 2026-12-09
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.09-2 — 2026-12-09
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.09-1 — 2026-12-09
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
