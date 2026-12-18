@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.17-1** · commit `7963473` · 2026-12-17
+Változat: **r2026.12.18-2** · commit `c975419` · 2026-12-18
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -715,7 +715,7 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-104` Feri látja, mi ment ki és mi működött
 - `FERI-AC-105` A Bufferben írt posztok is egy helyen látszanak
 - `FERI-AC-106` Feri hozzád igazodik
-- `FERI-AC-107` Minden poszthoz kapsz márkahű képet, fotó nélkül is
+- `FERI-AC-107` Minden poszthoz kapsz márkahű képet, fotó nélkül is, a csatorna saját arculatával
 
 ### Arculat és sablonok
 
@@ -753,7 +753,7 @@ A szervezet **arculata** egy helyen él: logó, hivatalos weboldal, **Arculat-k�
 - `ARCULAT-AC-23` Nyitókép öröklése
 - `ARCULAT-AC-24` Összeg-javaslatok öröklése
 - `ARCULAT-AC-25` Fejléc és favicon
-- `ARCULAT-AC-26` Saját, márkahű képsablonok a posztokhoz
+- `ARCULAT-AC-26` Saját, márkahű képsablonok a posztokhoz, csatornánként
 
 ## Szervezetek, felhasználók, üzemeltetés
 
@@ -924,6 +924,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.17-1 — 2026-12-17
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.15-2 — 2026-12-15
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.15-1 — 2026-12-15
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -979,18 +991,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** nincs ügyfelet érintő változás.
 
 ### r2026.12.11-2 — 2026-12-11
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.11-1 — 2026-12-11
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.09-3 — 2026-12-09
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
