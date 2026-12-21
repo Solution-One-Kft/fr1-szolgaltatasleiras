@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.21-2** · commit `d642333` · 2026-12-21
+Változat: **r2026.12.21-4** · commit `0924665` · 2026-12-21
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -831,6 +831,7 @@ A szervezet (alapítvány, egyesület) a platform ügyfele: hozzá tartoznak az 
 - `SZERVEZET-AC-50` A munkatárs előre látja, mely szervezeti adatokat csak az admin módosíthat
 - `SZERVEZET-AC-51` A szervezet és a képviselő elérhetősége egyértelmű, saját mezőkben él
 - `SZERVEZET-AC-52` A Beállítások minden oldala kihasználja a képernyőt
+- `SZERVEZET-AC-53` A beállítások morzsamenüje mindenhol magyar feliratot mutat
 
 ### Felhasználók, belépés és szerepkörök
 
@@ -945,6 +946,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.21-2 — 2026-12-21
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.21-1 — 2026-12-21
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** Egyedi objektum (Pro, , ) — a felület is elkészült
+
 ### r2026.12.19-2 — 2026-12-19
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -1000,18 +1013,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** nincs ügyfelet érintő változás.
 
 ### r2026.12.14-3 — 2026-12-14
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.14-2 — 2026-12-14
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.14-1 — 2026-12-14
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
