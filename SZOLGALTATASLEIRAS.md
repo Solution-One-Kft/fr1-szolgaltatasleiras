@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.19-2** · commit `f45a31a` · 2026-12-19
+Változat: **r2026.12.21-2** · commit `d642333` · 2026-12-21
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -338,6 +338,7 @@ A szervezet külső rendszere (pl. egy weboldali kérdőív) **egy biztonságos 
 - `INTEG-AC-13` Külső rendszer a szervezet adatait is frissítheti, lead nélkül
 - `INTEG-AC-14` A Civil Tájoló naponta frissíti és bővíti a Cég-készletet
 - `INTEG-AC-15` Az eltérő ÁFA-kódú adószám nem hoz létre duplikált Céget
+- `INTEG-AC-16` Egyedi rekord írása integrációból
 
 ### Egyedi mezők és elrendezések (Fundraiser One)
 
@@ -364,6 +365,24 @@ A Pro-szervezet **saját mezőket** vehet fel a rekordjaira, fejlesztő nélkül
 - `MEZO-AC-19` A Tájoló-adatot a partner és a felhasználó nem rontja el
 - `MEZO-AC-20` A hosszú mezőlistánál is kényelmes az elrendezés
 - `MEZO-AC-21` A kétoszlopos szakasz második oszlopa is használható
+
+### Egyedi objektumok (Fundraiser One)
+
+A Pro-szervezet **saját objektumot** hozhat létre — például „1% év”, „Pályázat”, „Önkéntes alkalom”, „Szponzori csomag” —, saját mezőkkel és elrendezéssel, és **bármely más objektumhoz kapcsolhatja** egy **Hivatkozás** mezővel (Cég, Kontakt, Lehetőség, Támogatás, Vállalás, Kampány, Teljesítendő, Tagsági termék, Tagság, vagy egy másik egyedi objektum). A referencia a Salesforce custom object + lookup relationship; fő–részlet (master-detail) kapcsolat, roll-up és számított mező ebben a körben nincs.
+
+**Vállalt működés**
+
+- `OBJ-AC-01` Csak Pro
+- `OBJ-AC-02` Objektum létrehozása
+- `OBJ-AC-03` Mezők és elrendezés
+- `OBJ-AC-04` Hivatkozás mezőtípus
+- `OBJ-AC-05` Kapcsolt lista
+- `OBJ-AC-06` Törlés és összevonás
+- `OBJ-AC-07` Rekordlap és lista nézet
+- `OBJ-AC-08` Mezőtörténet
+- `OBJ-AC-09` Riport
+- `OBJ-AC-10` Jogosultság és határ
+- `OBJ-AC-11` Platform
 
 ### Tagság és fokozatok (Fundraiser One Pro)
 
@@ -606,6 +625,8 @@ A Data Import app a szervezet korábbi nyilvántartását (Excel- vagy CSV-tábl
 - `IMPORT-AC-30` A betöltött szervezetek nevükkel látszanak
 - `IMPORT-AC-31` 59 vagy 30 000 sor mellett is egy képernyő a feldolgozás
 - `IMPORT-AC-32` Rövid, áttekinthető leképezés
+- `IMPORT-AC-33` Egyedi objektum betöltése
+- `IMPORT-AC-34` Hivatkozás nem található
 
 ### Feri (FeR1)
 
@@ -924,6 +945,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.19-2 — 2026-12-19
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.19-1 — 2026-12-19
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.18-2 — 2026-12-18
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -979,18 +1012,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** nincs ügyfelet érintő változás.
 
 ### r2026.12.14-1 — 2026-12-14
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.13-1 — 2026-12-13
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.12-2 — 2026-12-12
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
