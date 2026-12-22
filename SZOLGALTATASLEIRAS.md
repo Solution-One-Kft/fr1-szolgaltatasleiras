@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.21-4** · commit `0924665` · 2026-12-21
+Változat: **r2026.12.22-1** · commit `a1325af` · 2026-12-22
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -268,6 +268,7 @@ A Fundraiser One a szervezet támogatói nyilvántartása, a Salesforce NPSP min
 - `KONTAKT-AC-27` Lehetőség, Támogatás, Vállalás törlése
 - `KONTAKT-AC-28` A törölt kontakt hozzájárulás-naplója
 - `KONTAKT-AC-29` A kiküldött levél előnézete
+- `KONTAKT-AC-30` A kontakt Cégei és kapcsolt rekordjai egy helyen, a Kapcsolódó fülön
 
 ### Cégek (Fundraiser One)
 
@@ -946,6 +947,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.21-4 — 2026-12-21
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.21-3 — 2026-12-21
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** Kapcsolódó listák a beállítás szerint:
+
 ### r2026.12.21-2 — 2026-12-21
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -1001,18 +1014,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** nincs ügyfelet érintő változás.
 
 ### r2026.12.14-5 — 2026-12-14
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.14-4 — 2026-12-14
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.14-3 — 2026-12-14
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
