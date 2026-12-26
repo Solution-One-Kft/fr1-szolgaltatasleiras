@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.22-1** · commit `a1325af` · 2026-12-22
+Változat: **r2026.12.26-1** · commit `d41ebfd` · 2026-12-26
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -43,6 +43,7 @@ Az adományoldal a szervezet saját, nyilvános oldala, ahol bárki egyszeri ado
 - `ESETI-AC-14` Termék-kapu az FR1 nyilvános felületén
 - `ESETI-AC-15` Letiltott címre a köszönőlevél nem megy ki
 - `ESETI-AC-17` Jegyvásárlás nem adomány
+- `ESETI-AC-18` Név nélkül csak a nyilvános adomány-adat olvasható
 
 ### Rendszeres adomány
 
@@ -269,6 +270,8 @@ A Fundraiser One a szervezet támogatói nyilvántartása, a Salesforce NPSP min
 - `KONTAKT-AC-28` A törölt kontakt hozzájárulás-naplója
 - `KONTAKT-AC-29` A kiküldött levél előnézete
 - `KONTAKT-AC-30` A kontakt Cégei és kapcsolt rekordjai egy helyen, a Kapcsolódó fülön
+- `KONTAKT-AC-31` Közös támogatónál csak a sajátját látja a szervezet
+- `KONTAKT-AC-32` Kontakt kívülről közvetlenül nem írható
 
 ### Cégek (Fundraiser One)
 
@@ -554,6 +557,8 @@ A Fundraiser One-szervezet két módon ír a támogatóinak: **kézzel**, egy ko
 - `JOURNEY-AC-77` Forrás-szűrő a „Lead jött létre” indítón
 - `JOURNEY-AC-78` A levél a szervezet adatait is meg tudja szólítani
 - `JOURNEY-AC-79` A journey a Cég adatai szerint is elágazhat
+- `JOURNEY-AC-80` Küldő domain csak igazolt szervezethez
+- `JOURNEY-AC-81` Tranzakciós journey-levél csak kártya- vagy fizetés-indítónál
 
 ### Riportok
 
@@ -881,6 +886,7 @@ A platformon egy fiók egy e-mail-cím. Belépni a márka saját címén lehet (
 - `SZEREPKOR-AC-33` Rekordonkénti láthatóság: szervezeti vagy privát
 - `SZEREPKOR-AC-34` A partner leveleinek tartalma a partneré
 - `SZEREPKOR-AC-35` A partner egyetlen, fókuszált appot kap
+- `SZEREPKOR-AC-36` A meghívó-levelek korlátja
 
 ### Adoption Dashboard
 
@@ -927,6 +933,7 @@ A rövid link egy könnyen megosztható cím (`r.fussukossze.hu/kovacs-anna`), a
 - `LINK-AC-08` Hiba esetén a link mindig visz valahova
 - `LINK-AC-10` A fő alkalmazás `/r/<link-név>` útvonala csak a platform saját címeire irányít át
 - `LINK-AC-12` A cél-cím csak `https://` lehet; a futó (és minden nem platform admin felhasználó) linkje csak a platform saját oldalaira
+- `LINK-AC-13` Kattintást csak a szerver rögzít
 
 ### Ütemezett folyamatok
 
@@ -946,6 +953,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - `UTEMEZETT-AC-11` A háttér-munkasorok helyreállnak és ledolgozódnak
 
 ## Változásnapló
+
+### r2026.12.22-1 — 2026-12-22
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.21-5 — 2026-12-21
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** A Feri-posztok törlése: · Közösségi képkártyák: · Kontakt-lap:
 
 ### r2026.12.21-4 — 2026-12-21
 
@@ -1002,18 +1021,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** nincs ügyfelet érintő változás.
 
 ### r2026.12.15-2 — 2026-12-15
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.15-1 — 2026-12-15
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.14-5 — 2026-12-14
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
