@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.26-1** · commit `d41ebfd` · 2026-12-26
+Változat: **r2026.12.27-4** · commit `73544d2` · 2026-12-27
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -147,6 +147,7 @@ A rendezvény a magyar civil fundraising egyik fő bázisépítő formája. A **
 - `ESEMENY-AC-14` A Rendezvények app
 - `ESEMENY-AC-15` Agent- és keresőbarát eseményoldal
 - `ESEMENY-AC-16` Gépi változat és indexelés
+- `ESEMENY-AC-17` A rendelés és a regisztráció korlátos
 
 ### Lead-oldalak
 
@@ -224,6 +225,7 @@ Minden online adomány a **Stripe**-on megy át. A szervezet a platformból ind�
 - `FIZETES-AC-23` Jegyfizetés a szervezet fiókján
 - `FIZETES-AC-24` A webhook jegy-ága
 - `FIZETES-AC-25` Radar-tájékoztató a Stripe-lépésnél
+- `FIZETES-AC-26` Az adomány célját a támogató választja
 
 ## Támogatói nyilvántartás (Fundraiser One)
 
@@ -295,6 +297,7 @@ A **Cég** (a Salesforce Accountja) a szervezet támogatói közül a vállalat,
 - `CEG-AC-14` A duplikált Cég egy lépésben összevonható, semmi nem vész el
 - `CEG-AC-15` A tévedésből létrejött Cég törölhető
 - `CEG-AC-16` A duplikált Cég látszik a listán és a Cég lapján
+- `CEG-AC-17` Az űrlapról érkezett cég-kapcsolatot te fogadod el
 
 ### Partnerportál (Fundraiser One)
 
@@ -468,6 +471,7 @@ Ez a terület azt tartja nyilván, ki mihez járult hozzá: a szervezet marketin
 - `HOZZAJARULAS-AC-13` Magyar, üzleti feliratok egy közös szótárból
 - `HOZZAJARULAS-AC-14` A naplózott rendszerlevelekben a személyes megerősítő és lemondó linkek rejtve vannak
 - `HOZZAJARULAS-AC-15` A köszönőlevélből is egy kattintással le lehet iratkozni
+- `HOZZAJARULAS-AC-16` A leiratkozás válasza semleges
 
 ### Journey és levelezés
 
@@ -559,6 +563,8 @@ A Fundraiser One-szervezet két módon ír a támogatóinak: **kézzel**, egy ko
 - `JOURNEY-AC-79` A journey a Cég adatai szerint is elágazhat
 - `JOURNEY-AC-80` Küldő domain csak igazolt szervezethez
 - `JOURNEY-AC-81` Tranzakciós journey-levél csak kártya- vagy fizetés-indítónál
+- `JOURNEY-AC-82` A levélben csak a sablon változói cserélődnek
+- `JOURNEY-AC-83` A levélkeret címzettben számol
 
 ### Riportok
 
@@ -743,6 +749,8 @@ Feri a szervezet AI-asszisztense a Fundraiser One-ban, külön licenccel (FeR1, 
 - `FERI-AC-105` A Bufferben írt posztok is egy helyen látszanak
 - `FERI-AC-106` Feri hozzád igazodik
 - `FERI-AC-107` Minden poszthoz kapsz márkahű képet, fotó nélkül is, a csatorna saját arculatával
+- `FERI-AC-109` Egy feltöltött dokumentum nem adhat utasítást Ferinek
+- `FERI-AC-110` Jóváhagyás előtt látod, hová visz a levél minden linkje
 
 ### Arculat és sablonok
 
@@ -838,6 +846,9 @@ A szervezet (alapítvány, egyesület) a platform ügyfele: hozzá tartoznak az 
 - `SZERVEZET-AC-51` A szervezet és a képviselő elérhetősége egyértelmű, saját mezőkben él
 - `SZERVEZET-AC-52` A Beállítások minden oldala kihasználja a képernyőt
 - `SZERVEZET-AC-53` A beállítások morzsamenüje mindenhol magyar feliratot mutat
+- `SZERVEZET-AC-54` A nyilvános cím a szervezeté
+- `SZERVEZET-AC-55` Ami a szervezeté, nála marad
+- `SZERVEZET-AC-56` A szerver csak nyilvános címről és a saját mappából olvas képet
 
 ### Felhasználók, belépés és szerepkörök
 
@@ -887,6 +898,9 @@ A platformon egy fiók egy e-mail-cím. Belépni a márka saját címén lehet (
 - `SZEREPKOR-AC-34` A partner leveleinek tartalma a partneré
 - `SZEREPKOR-AC-35` A partner egyetlen, fókuszált appot kap
 - `SZEREPKOR-AC-36` A meghívó-levelek korlátja
+- `SZEREPKOR-AC-38` Csak az nyilvános, akinek nyilvános oldala van
+- `SZEREPKOR-AC-39` A szerepkörök kívülről nem kérdezhetők le
+- `SZEREPKOR-AC-40` Külső kapcsolat, kulcs és keret csak az Adminé
 
 ### Adoption Dashboard
 
@@ -954,6 +968,36 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.27-3 — 2026-12-27
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** Futói összesítő levél. · Érdeklődő-űrlap és rövid linkek.
+- **Fundraiser One:** A szervezeti szövegek formázása a saját helyén marad. · Képek csak nyilvános címről és a szervezet saját tárhelyéről. · Futó journey indítója zárolt. · A levélkeret címzettben számol. · Rendezvények: korlátos foglalás. · Nyilvános demó: napi korlát. · A leiratkozás válasza semleges. · A hibajegy-értesítő korlátos. · A demóba nem kerül át valódi látogató adata. · A szerver csak nyilvános címről és a szervezet saját mappájából olvas képet. · A blogcikk törzsébe írt nyers HTML szövegként jelenik meg.
+
+### r2026.12.27-2 — 2026-12-27
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** Levél és cég-kapcsolat · Felmérés-elemzés · Feri memóriája · Feltöltött tartalom · Linkek a jóváhagyáskor
+
+### r2026.12.27-1 — 2026-12-27
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.26-1 — 2026-12-26
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.25-1 — 2026-12-25
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.22-1 — 2026-12-22
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -991,36 +1035,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** Egyedi objektum (Pro, , ) — a felület is elkészült
 
 ### r2026.12.19-2 — 2026-12-19
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.19-1 — 2026-12-19
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.18-2 — 2026-12-18
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.18-1 — 2026-12-18
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.17-1 — 2026-12-17
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.15-2 — 2026-12-15
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
