@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.27-4** · commit `73544d2` · 2026-12-27
+Változat: **r2026.12.27-6** · commit `9ab6402` · 2026-12-27
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -226,6 +226,9 @@ Minden online adomány a **Stripe**-on megy át. A szervezet a platformból ind�
 - `FIZETES-AC-24` A webhook jegy-ága
 - `FIZETES-AC-25` Radar-tájékoztató a Stripe-lépésnél
 - `FIZETES-AC-26` Az adomány célját a támogató választja
+- `FIZETES-AC-27` Csak kifizetett, forintos fizetés könyvelődik
+- `FIZETES-AC-28` Összeghatár és indítási korlát
+- `FIZETES-AC-29` A fizetés nem írja át más adatát
 
 ## Támogatói nyilvántartás (Fundraiser One)
 
@@ -444,7 +447,7 @@ A lehetőségnek **rekordtípusa** van (a Salesforce Record Type mintájára). A
 
 ### Hozzájárulás és leiratkozás
 
-Ez a terület azt tartja nyilván, ki mihez járult hozzá: a szervezet marketing-leveleihez, a platform tájékoztatásához, a telefonos megkereséshez, a neve nyilvános megjelenítéséhez és a sütikhez. Minden nyilatkozat egy **csak bővíthető naplóba** kerül: utólag nem javítható és nem törölhető, a visszavonás új sor. A naplósor azt is rögzíti, melyik szövegváltozat volt érvényben. A leiratkozás **szervezetenként** működik: aki egy szervezet levele alól leiratkozik, a többi szervezetnek adott hozzájárulását megtartja. A marketing-levél küldése előtt a rendszer mindig megnézi a legfrissebb nyilatkozatot.
+Ez a terület azt tartja nyilván, ki mihez járult hozzá: a szervezet marketing-leveleihez, a platform tájékoztatásához, a telefonos megkereséshez és a sütikhez (a név nyilvános megjelenítéséhez adott korábbi hozzájárulások megmaradnak). Minden nyilatkozat egy **csak bővíthető naplóba** kerül: utólag nem javítható és nem törölhető, a visszavonás új sor. A naplósor azt is rögzíti, melyik szövegváltozat volt érvényben. A leiratkozás **szervezetenként** működik: aki egy szervezet levele alól leiratkozik, a többi szervezetnek adott hozzájárulását megtartja. A marketing-levél küldése előtt a rendszer mindig megnézi a legfrissebb nyilatkozatot.
 
 **Mit nem rögzítünk:** IP-címet a hozzájárulásnál nem, mert a bizonyíték a szövegváltozat, az időbélyeg és a forrás; a süti-döntés a böngészőben él, a szerveren nem naplózódik (a sáv szövege verziózott). A támogató ÁSZF-elfogadása viszont naplósor (HOZZAJARULAS-AC-10). A régi hírlevél-feliratkozás (napló nélkül) kivezetve.
 
@@ -472,6 +475,7 @@ Ez a terület azt tartja nyilván, ki mihez járult hozzá: a szervezet marketin
 - `HOZZAJARULAS-AC-14` A naplózott rendszerlevelekben a személyes megerősítő és lemondó linkek rejtve vannak
 - `HOZZAJARULAS-AC-15` A köszönőlevélből is egy kattintással le lehet iratkozni
 - `HOZZAJARULAS-AC-16` A leiratkozás válasza semleges
+- `HOZZAJARULAS-AC-17` Nincs hozzájárulás a név nyilvános megjelenítéséhez
 
 ### Journey és levelezés
 
@@ -968,6 +972,12 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.27-4 — 2026-12-27
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** A futó oldala a futóé.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
 ### r2026.12.27-3 — 2026-12-27
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -1033,9 +1043,3 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
 - **Fundraiser One:** Egyedi objektum (Pro, , ) — a felület is elkészült
-
-### r2026.12.19-2 — 2026-12-19
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
