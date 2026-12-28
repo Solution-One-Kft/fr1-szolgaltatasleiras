@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.27-6** · commit `9ab6402` · 2026-12-27
+Változat: **r2026.12.28-3** · commit `240e18c` · 2026-12-28
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -74,6 +74,8 @@ A rendszeres adomány havi kártyás megbízás, amit az adományozó a szerveze
 - `RENDSZERES-AC-16` A kártyafrissítő link
 - `RENDSZERES-AC-17` A lemondás-visszaigazoló Fundraiser One-szervezetnél a szervezet nevében megy
 - `RENDSZERES-AC-18` A szervezeti admin a vállalás lapján lemondhatja a platformon futó rendszeres támogatást
+- `RENDSZERES-AC-19` A lemondás napja és a „meddig él” külön látszik
+- `RENDSZERES-AC-20` A köszönőoldal a lemondó linkre utal
 
 ### P2P: verseny, futó, csapat
 
@@ -229,6 +231,8 @@ Minden online adomány a **Stripe**-on megy át. A szervezet a platformból ind�
 - `FIZETES-AC-27` Csak kifizetett, forintos fizetés könyvelődik
 - `FIZETES-AC-28` Összeghatár és indítási korlát
 - `FIZETES-AC-29` A fizetés nem írja át más adatát
+- `FIZETES-AC-30` Egyidejű értesítés, egy támogató
+- `FIZETES-AC-31` A támogató üzenete nem megy a Stripe-hoz
 
 ## Támogatói nyilvántartás (Fundraiser One)
 
@@ -569,6 +573,8 @@ A Fundraiser One-szervezet két módon ír a támogatóinak: **kézzel**, egy ko
 - `JOURNEY-AC-81` Tranzakciós journey-levél csak kártya- vagy fizetés-indítónál
 - `JOURNEY-AC-82` A levélben csak a sablon változói cserélődnek
 - `JOURNEY-AC-83` A levélkeret címzettben számol
+- `JOURNEY-AC-84` Lépés nélküli journey nem aktiválható
+- `JOURNEY-AC-85` A levelek és a kattintások naplójában a személyes lemondó, kártyafrissítő és megerősítő linkek rejtve vannak
 
 ### Riportok
 
@@ -902,6 +908,7 @@ A platformon egy fiók egy e-mail-cím. Belépni a márka saját címén lehet (
 - `SZEREPKOR-AC-34` A partner leveleinek tartalma a partneré
 - `SZEREPKOR-AC-35` A partner egyetlen, fókuszált appot kap
 - `SZEREPKOR-AC-36` A meghívó-levelek korlátja
+- `SZEREPKOR-AC-37` Más szerepköre nem kérdezhető le
 - `SZEREPKOR-AC-38` Csak az nyilvános, akinek nyilvános oldala van
 - `SZEREPKOR-AC-39` A szerepkörök kívülről nem kérdezhetők le
 - `SZEREPKOR-AC-40` Külső kapcsolat, kulcs és keret csak az Adminé
@@ -972,6 +979,36 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.28-1 — 2026-12-28
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** A főoldalon látszik, mit válthat ki a rendszer. · Ábra a nyolc területről: · Külön blokk a marketing-automatizációról · Új főcím:
+
+### r2026.12.27-8 — 2026-12-27
+
+- **Ökoszisztéma:** Az ügyfélkörnyezet kiadás utáni ellenőrzése nem ad téves figyelmeztetést a Feri képkereső kulcsára
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** Feri új alapmodellen dolgozik · Feri napi tanulásából nem vész el a több forrásból levont tanulság.
+
+### r2026.12.27-7 — 2026-12-27
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** A támogató üzenete nem kerül át a fizetési szolgáltatóhoz.
+- **Fundraiser One:** A lemondott vállalásnál külön látszik, mikor mondták le és meddig él. · A rendszeres támogatás köszönőoldala a visszaigazoló levél lemondó linkjére utal. · A dátum-alapú journey eltolása menthető. · Lépés nélküli journey aktiválásakor érthető üzenet jelenik meg · A marketing-levélen is legfeljebb 5 CC-cím lehet · A kontakt összesített összegei 2,1 milliárd Ft fölött is pontosak. · A Cég elrendezésében a Partner-foglalás sora mellett látszik, mikor jelenik meg · A demó-igénylés háttérfeladat mellett is sikerül. · A levelek és a kattintások naplójában a személyes linkek rejtve vannak. · Más felhasználó szerepköre és szervezeti tagsága bejelentkezve sem deríthető ki.
+
+### r2026.12.27-6 — 2026-12-27
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.27-5 — 2026-12-27
+
+- **Ökoszisztéma:** Csak a platformon indított, kifizetett támogatás kerül a számokba. · A fizetés nem írja át a meglévő támogató nevét. · Összeghatárok és indítási korlát a fizetéseknél. · Új fizetés csak forintban indul. · A fizetési napló személyes adatai törlődnek. · A köszönőlevélben a beírt név biztonságosan jelenik meg.
+- **Fussuk Össze:** Egyszerűbb adományoldal.
+- **Fundraiser One:** A rendszeres megbízás ára a munkamenettel együtt készül.
+
 ### r2026.12.27-4 — 2026-12-27
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -1013,33 +1050,3 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
 - **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.21-5 — 2026-12-21
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** A Feri-posztok törlése: · Közösségi képkártyák: · Kontakt-lap:
-
-### r2026.12.21-4 — 2026-12-21
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.21-3 — 2026-12-21
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** Kapcsolódó listák a beállítás szerint:
-
-### r2026.12.21-2 — 2026-12-21
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.21-1 — 2026-12-21
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** Egyedi objektum (Pro, , ) — a felület is elkészült
