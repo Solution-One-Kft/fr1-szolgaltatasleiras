@@ -1,6 +1,6 @@
 # Szolgáltatásleírás — Fundraiser One és Fussuk Össze
 
-Változat: **r2026.12.28-3** · commit `240e18c` · 2026-12-28
+Változat: **r2026.12.28-5** · commit `82b1c5e` · 2026-12-28
 
 > Ez a dokumentum az Általános Szerződési Feltételek (ÁSZF) része: azt írja le, hogyan működik ma a szolgáltatás. Minden éles
 > kiadással frissül, és csak a ténylegesen működő funkciókat tartalmazza. A „Vállalt működés” pontok állandó azonosítójúak.
@@ -979,6 +979,18 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 
 ## Változásnapló
 
+### r2026.12.28-3 — 2026-12-28
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** nincs ügyfelet érintő változás.
+
+### r2026.12.28-2 — 2026-12-28
+
+- **Ökoszisztéma:** nincs ügyfelet érintő változás.
+- **Fussuk Össze:** nincs ügyfelet érintő változás.
+- **Fundraiser One:** Az árlistában az ellenőrzés dátuma egy sorban marad.
+
 ### r2026.12.28-1 — 2026-12-28
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
@@ -1034,18 +1046,6 @@ Néhány feladatot nem egy felhasználói kattintás indít, hanem az óra: az a
 - **Fundraiser One:** nincs ügyfelet érintő változás.
 
 ### r2026.12.26-1 — 2026-12-26
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.25-1 — 2026-12-25
-
-- **Ökoszisztéma:** nincs ügyfelet érintő változás.
-- **Fussuk Össze:** nincs ügyfelet érintő változás.
-- **Fundraiser One:** nincs ügyfelet érintő változás.
-
-### r2026.12.22-1 — 2026-12-22
 
 - **Ökoszisztéma:** nincs ügyfelet érintő változás.
 - **Fussuk Össze:** nincs ügyfelet érintő változás.
